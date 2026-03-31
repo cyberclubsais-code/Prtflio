@@ -1,0 +1,125 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #020617;
+    color: white;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+    margin: 0;
+}
+
+.hero span {
+    background: linear-gradient(90deg, #38bdf8, #6366f1);
+    background-clip: text; 
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: #94a3b8;
+    margin-top: 10px;
+}
+
+/* TAGLINE */
+.tagline {
+    text-align: center;
+    color: #38bdf8;
+    margin-top: -20px;
+    margin-bottom: 20px;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+h2 {
+    border-left: 4px solid #38bdf8;
+    padding-left: 10px;
+    margin-bottom: 20px;
+}
+
+/* GRID LAYOUTS */
+.about-container,
+.know-container,
+.learning-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* CARDS */
+.card,
+.about-card,
+.know-card,
+.learning-card,
+.contact-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: all 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.card:hover,
+.about-card:hover,
+.know-card:hover,
+.learning-card:hover,
+.contact-card:hover {
+    transform: translateY(-6px) scale(1.01);
+    border-color: #38bdf8;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(90deg, #38bdf8, #6366f1);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+}
+
+.contact-card {
+    display: inline-block;
+}
+
+.contact-card a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #94a3b8;
+}
